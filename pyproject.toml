@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "realpass"
+version = "0.1.0"
+description = "AOV-guided neural finish pass for path-traced renders, with swappable backends."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Jose Carter"},
+]
+keywords = ["rendering", "octane", "cinema4d", "exr", "aov", "neural-rendering", "dlss", "cosmos"]
+dependencies = [
+  "numpy>=1.26",
+  "Pillow>=10.0",
+  "scipy>=1.11",
+  "OpenEXR>=3.3",
+]
+
+[project.optional-dependencies]
+controlnet = [
+  "torch>=2.5",
+  "diffusers>=0.32",
+  "transformers>=4.46",
+  "accelerate>=1.0",
+  "safetensors>=0.4",
+  "huggingface-hub>=0.26",
+]
+cosmos = [
+  "huggingface-hub>=0.36",
+]
+
+[project.scripts]
+realpass = "realpass.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

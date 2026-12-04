@@ -1,0 +1,298 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU (16 GB)",
+  "total_wall_s": 105.6,
+  "scenes": [
+    {
+      "id": "rainstreet_f0078",
+      "title": "Rainstreet (night street, frame 78)",
+      "category": "Night street",
+      "resolution": "1920x804",
+      "passes": [
+        "beauty",
+        "depth",
+        "normal",
+        "albedo",
+        "motion",
+        "material_id",
+        "cryptomatte"
+      ],
+      "protect": [
+        "marquee"
+      ],
+      "baseline": {
+        "elapsed_s": 0.774,
+        "peak_vram_mb": 0.0,
+        "metrics": {
+          "ssim": 0.9629,
+          "edge_ssim": 0.9839,
+          "psnr_db": 34.35,
+          "luma_delta": 0.0038,
+          "depth_edge_corr": 0.9938
+        }
+      },
+      "controlnet": {
+        "elapsed_s": 24.33,
+        "peak_vram_mb": 11888.7,
+        "peak_vram_gb": 11.61,
+        "metrics": {
+          "ssim": 0.6418,
+          "edge_ssim": 0.5359,
+          "psnr_db": 22.7,
+          "luma_delta": 0.0057,
+          "depth_edge_corr": 0.7262
+        },
+        "metadata": {
+          "model": "realvisxl_v50",
+          "controlnet": "controlnet_union_sdxl_promax",
+          "inference_res": "1536x640",
+          "output_res": "1920x804",
+          "steps": 30,
+          "strength": 0.44,
+          "structure": 0.84,
+          "tone": 0.56,
+          "guidance_scale": 6.02,
+          "used_aovs": [
+            "depth",
+            "normal",
+            "edges"
+          ],
+          "used_protect_mask": true,
+          "total_with_load_s": 35.01,
+          "seed": 42
+        }
+      }
+    },
+    {
+      "id": "interior_loft",
+      "title": "Concrete gallery loft (sunlit interior)",
+      "category": "Interior",
+      "resolution": "1280x720",
+      "passes": [
+        "beauty",
+        "depth",
+        "normal",
+        "albedo",
+        "motion",
+        "material_id",
+        "cryptomatte"
+      ],
+      "protect": [],
+      "baseline": {
+        "elapsed_s": 0.435,
+        "peak_vram_mb": 0.0,
+        "metrics": {
+          "ssim": 0.9941,
+          "edge_ssim": 0.9593,
+          "psnr_db": 37.41,
+          "luma_delta": 0.0084,
+          "depth_edge_corr": 0.9949
+        }
+      },
+      "controlnet": {
+        "elapsed_s": 13.56,
+        "peak_vram_mb": 12178.4,
+        "peak_vram_gb": 11.89,
+        "metrics": {
+          "ssim": 0.9035,
+          "edge_ssim": 0.6134,
+          "psnr_db": 26.59,
+          "luma_delta": 0.006,
+          "depth_edge_corr": 0.7864
+        },
+        "metadata": {
+          "model": "realvisxl_v50",
+          "controlnet": "controlnet_union_sdxl_promax",
+          "inference_res": "1280x720",
+          "output_res": "1280x720",
+          "steps": 30,
+          "strength": 0.5,
+          "structure": 0.86,
+          "tone": 0.58,
+          "guidance_scale": 6.11,
+          "used_aovs": [
+            "depth",
+            "normal",
+            "edges"
+          ],
+          "used_protect_mask": false,
+          "total_with_load_s": 13.56,
+          "seed": 42
+        }
+      }
+    },
+    {
+      "id": "product_audio",
+      "title": "Machined desktop DAC (studio product)",
+      "category": "Product",
+      "resolution": "1280x720",
+      "passes": [
+        "beauty",
+        "depth",
+        "normal",
+        "albedo",
+        "motion",
+        "material_id",
+        "cryptomatte"
+      ],
+      "protect": [],
+      "baseline": {
+        "elapsed_s": 0.48,
+        "peak_vram_mb": 0.0,
+        "metrics": {
+          "ssim": 0.9952,
+          "edge_ssim": 0.9675,
+          "psnr_db": 36.58,
+          "luma_delta": 0.0069,
+          "depth_edge_corr": 0.9944
+        }
+      },
+      "controlnet": {
+        "elapsed_s": 12.08,
+        "peak_vram_mb": 12181.0,
+        "peak_vram_gb": 11.9,
+        "metrics": {
+          "ssim": 0.9684,
+          "edge_ssim": 0.8753,
+          "psnr_db": 28.75,
+          "luma_delta": -0.015,
+          "depth_edge_corr": 0.8356
+        },
+        "metadata": {
+          "model": "realvisxl_v50",
+          "controlnet": "controlnet_union_sdxl_promax",
+          "inference_res": "1280x720",
+          "output_res": "1280x720",
+          "steps": 30,
+          "strength": 0.44,
+          "structure": 0.9,
+          "tone": 0.54,
+          "guidance_scale": 5.93,
+          "used_aovs": [
+            "depth",
+            "normal",
+            "edges"
+          ],
+          "used_protect_mask": false,
+          "total_with_load_s": 12.08,
+          "seed": 42
+        }
+      }
+    },
+    {
+      "id": "botanical_terrace",
+      "title": "Mediterranean agave terrace (vegetation)",
+      "category": "Vegetation",
+      "resolution": "1280x720",
+      "passes": [
+        "beauty",
+        "depth",
+        "normal",
+        "albedo",
+        "motion",
+        "material_id",
+        "cryptomatte"
+      ],
+      "protect": [],
+      "baseline": {
+        "elapsed_s": 0.537,
+        "peak_vram_mb": 0.0,
+        "metrics": {
+          "ssim": 0.9923,
+          "edge_ssim": 0.9158,
+          "psnr_db": 33.79,
+          "luma_delta": 0.0141,
+          "depth_edge_corr": 0.9945
+        }
+      },
+      "controlnet": {
+        "elapsed_s": 13.53,
+        "peak_vram_mb": 12181.3,
+        "peak_vram_gb": 11.9,
+        "metrics": {
+          "ssim": 0.8893,
+          "edge_ssim": 0.6017,
+          "psnr_db": 23.22,
+          "luma_delta": -0.0189,
+          "depth_edge_corr": 0.5978
+        },
+        "metadata": {
+          "model": "realvisxl_v50",
+          "controlnet": "controlnet_union_sdxl_promax",
+          "inference_res": "1280x720",
+          "output_res": "1280x720",
+          "steps": 30,
+          "strength": 0.56,
+          "structure": 0.8,
+          "tone": 0.62,
+          "guidance_scale": 6.29,
+          "used_aovs": [
+            "depth",
+            "normal",
+            "edges"
+          ],
+          "used_protect_mask": false,
+          "total_with_load_s": 13.53,
+          "seed": 42
+        }
+      }
+    },
+    {
+      "id": "brutalist_courtyard",
+      "title": "Brutalist reflecting colonnade (exterior)",
+      "category": "Exterior",
+      "resolution": "1280x720",
+      "passes": [
+        "beauty",
+        "depth",
+        "normal",
+        "albedo",
+        "motion",
+        "material_id",
+        "cryptomatte"
+      ],
+      "protect": [],
+      "baseline": {
+        "elapsed_s": 0.482,
+        "peak_vram_mb": 0.0,
+        "metrics": {
+          "ssim": 0.9947,
+          "edge_ssim": 0.9718,
+          "psnr_db": 38.43,
+          "luma_delta": 0.0048,
+          "depth_edge_corr": 0.9952
+        }
+      },
+      "controlnet": {
+        "elapsed_s": 12.92,
+        "peak_vram_mb": 12180.8,
+        "peak_vram_gb": 11.9,
+        "metrics": {
+          "ssim": 0.9289,
+          "edge_ssim": 0.6668,
+          "psnr_db": 27.01,
+          "luma_delta": -0.0048,
+          "depth_edge_corr": 0.7425
+        },
+        "metadata": {
+          "model": "realvisxl_v50",
+          "controlnet": "controlnet_union_sdxl_promax",
+          "inference_res": "1280x720",
+          "output_res": "1280x720",
+          "steps": 30,
+          "strength": 0.5,
+          "structure": 0.86,
+          "tone": 0.58,
+          "guidance_scale": 6.11,
+          "used_aovs": [
+            "depth",
+            "normal",
+            "edges"
+          ],
+          "used_protect_mask": false,
+          "total_with_load_s": 12.92,
+          "seed": 42
+        }
+      }
+    }
+  ]
+}
